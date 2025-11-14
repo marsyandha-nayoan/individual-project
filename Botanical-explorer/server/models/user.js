@@ -29,7 +29,7 @@ module.exports = (sequelize, DataTypes) => {
     },
     password: {
       type: DataTypes.STRING,
-      allowNull: true
+  
     },
     googleId: {
       type: DataTypes.STRING,
@@ -41,7 +41,9 @@ module.exports = (sequelize, DataTypes) => {
     modelName: 'User',
   });
   User.beforeCreate((user) => {
-    user.password = hashPassword(user.password)
+    if(user.password){
+      user.password = hashPassword(user.password)
+    }
   })
   return User;
 };
