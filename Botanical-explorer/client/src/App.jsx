@@ -21,7 +21,7 @@ import AboutPage from './pages/AboutPage';
 
 function App() {
   const dispatch = useDispatch();
-  const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID;
+  const GOOGLE_CLIENT_ID ="653044047014-g04t7krkvkeejrmhe6562brkm1lq0s1p.apps.googleusercontent.com";
 
   // Check localStorage untuk auth saat app load
   useEffect(() => {
