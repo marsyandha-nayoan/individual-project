@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Base URL dari environment variable
-const baseURL = 'http://localhost:3000/';
+const baseURL = 'https://individual-project.isawelldone.site/';
 
 // Create axios instance
 const api = axios.create({
