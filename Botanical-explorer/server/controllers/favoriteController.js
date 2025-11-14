@@ -72,6 +72,7 @@ class FavoriteController {
     const UserId = req.user.id;
     const { flowerId } = req.params; // ambil flowerId dari URL
 
+    console.log(UserId, flowerId)
     // Cari favorite berdasarkan UserId dan flowerId
     const favorite = await Favorite.findOne({
       where: { UserId, flowerId }
